@@ -45,6 +45,9 @@ body{
     gap: 10px;
     align-items: center;
 }
+.navbar__s4{
+    display: none;
+}
 /*mylearning popup*/
 .mylearning{
     position: relative;
@@ -95,13 +98,14 @@ body{
     width: 100%;
 }
 .sale-image__offer{
-    width: 35%;
+    width: 40%;
     padding: 2%;
     border: solid black 1px;
     background-color: white;
     position:absolute;
     top:10%;
     left: 10%;
+    display: flex;
     flex-basis: 1%;
     flex-wrap: wrap;
     animation-name: zoom;
@@ -130,7 +134,9 @@ body{
     margin: 10px;
 }
 .course__card{
-    width: 300px;
+    flex-grow: 1;
+    flex-basis: 20%;
+    margin: ;
 }
 .course__card img{
     width: 100%;
@@ -179,3 +185,30 @@ body{
     display: flex;
     justify-content: space-between;
 }
+
+/*media qurues*/
+@media screen and (max-width:800px) 
+{
+    body{
+        font-size: 10px;
+    }
+    
+}
+@media screen and (max-width:500px) 
+{
+    .course__card{
+        flex-basis: 40%;
+        margin: 5px;
+    }
+    .categories{
+        display: none;
+    }
+    .navbar__s2,.navbar__s3{
+        display: none;
+    }
+    .navbar__s4{
+        display: block;
+    }
+}
+
+
