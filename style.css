@@ -209,6 +209,9 @@ body{
     .navbar__s4{
         display: block;
     }
+    .sale-image__offer{
+        font-size: 5px;
+    }
 }
 
 
